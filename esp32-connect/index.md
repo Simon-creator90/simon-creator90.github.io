@@ -2,7 +2,7 @@
 ---
 ---
 
-<link rel="stylesheet" href="/style.css?v=5">
+<link rel="stylesheet" href="/style.css?v=6">
 
 <div class="site-layout">
 
@@ -10,13 +10,14 @@
 
 ### ESP32 Connect
 
-- [Startseite]({{ '/' | relative_url }})
 - [Funktionen](#funktionen)
 - [App-Verbindung](#verbindung)
 - [Datenvisualisierung](#visualisierung)
 - [Komponenten](#komponenten)
 - [So funktioniert es](#ablauf)
 - [Downloads](#downloads)
+
+**[↗ Startseite](/)**
 
 </aside>
 
@@ -31,7 +32,7 @@
 **ESP32 Connect** verbindet deinen ESP32 mit deinem Android-Smartphone. Über Bluetooth Low Energy (BLE) kannst du deinen Mikrocontroller kabellos steuern, Befehle senden und Daten empfangen.
 
 <div class="product-image">
-  <img src="{{ '/ressourcen/Esp32.jpg' | relative_url }}" alt="ESP32 Mikrocontroller">
+  <img src="/ressourcen/Esp32.jpg" alt="ESP32 Mikrocontroller">
 </div>
 
 ---
@@ -57,7 +58,7 @@
 
 <div class="feature-card">
   <div class="feature-image">
-    <img src="{{ '/ressourcen/Nicht_verbunden.jpg' | relative_url }}" alt="ESP32 Connect ohne Verbindung">
+    <img src="/ressourcen/Nicht_verbunden.jpg" alt="ESP32 Connect ohne Verbindung">
   </div>
   <div class="feature-text">
     <h3>Verbindung herstellen</h3>
@@ -67,7 +68,7 @@
 
 <div class="feature-card">
   <div class="feature-image">
-    <img src="{{ '/ressourcen/Verbunden.jpg' | relative_url }}" alt="ESP32 Connect mit verbundenem ESP32">
+    <img src="/ressourcen/Verbunden.jpg" alt="ESP32 Connect mit verbundenem ESP32">
   </div>
   <div class="feature-text">
     <h3>Verbunden und einsatzbereit</h3>
@@ -85,7 +86,7 @@
 
 <div class="feature-row">
   <div class="feature-image">
-    <img src="{{ '/ressourcen/Diagramm.jpg' | relative_url }}" alt="Diagramm mit empfangenen ESP32-Daten">
+    <img src="/ressourcen/Diagramm.jpg" alt="Diagramm mit empfangenen ESP32-Daten">
   </div>
   <div class="feature-text">
     <h3>Messwerte direkt auf dem Smartphone</h3>
@@ -132,9 +133,9 @@ Die beiden benötigten Dateien stehen hier zum Download bereit:
 
 <h3>Alle Dateien</h3>
 
-<p><a href="{{ '/ressourcen/esp32_connect.apk' | relative_url }}" download>Android-App herunterladen – esp32_connect.apk</a></p>
+<p><a href="/ressourcen/esp32_connect.apk" download>Android-App herunterladen – esp32_connect.apk</a></p>
 
-<p><a href="{{ '/ressourcen/esp32_connect.py' | relative_url }}" download>MicroPython-Programm herunterladen – esp32_connect.py</a></p>
+<p><a href="/ressourcen/esp32_connect.py" download>MicroPython-Programm herunterladen – esp32_connect.py</a></p>
 
 </div>
 
