@@ -125,8 +125,6 @@ Durch Antippen eines verfügbaren Sensors gelangst du zu einer eigenen Testansic
 
 </div>
 
-**Sensortest – die Sensoren deines Smartphones erkennen und ihre Messwerte direkt ausprobieren.**
-
 </main>
 </div>
 
