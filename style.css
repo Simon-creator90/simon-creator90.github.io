@@ -62,29 +62,23 @@ body {
 
 .home-header {
   text-align: center;
-  padding: 55px 20px 30px;
+  padding: 55px 20px 20px;
 }
 
 .home-header h1 {
   color: var(--accent);
   font-size: clamp(2.4rem, 5vw, 4rem);
   line-height: 1.2;
-  margin: 0 0 12px;
-}
-
-.home-header p {
-  color: var(--muted);
-  font-size: 1.15rem;
   margin: 0;
 }
 
 .project-selection {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 35px;
+  gap: 28px;
   width: calc(100% - 60px);
-  max-width: 1300px;
-  margin: 35px auto 70px;
+  max-width: 1040px;
+  margin: 30px auto 70px;
 }
 
 .project-tile {
@@ -112,18 +106,18 @@ body {
   width: 100%;
   aspect-ratio: 1 / 1;
   object-fit: contain;
-  padding: 20px;
+  padding: 16px;
   background: var(--surface-light);
 }
 
 .project-tile-caption {
-  padding: 24px;
+  padding: 18px;
   text-align: center;
 }
 
 .project-tile-caption h2 {
   color: var(--accent);
-  font-size: 1.8rem;
+  font-size: 1.6rem;
   margin: 0 0 8px;
 }
 
@@ -196,6 +190,29 @@ body {
   background: var(--surface-light);
   border-left-color: var(--accent);
   font-weight: 700;
+}
+
+/* Hervorgehobener Startseiten-Link */
+
+.sidebar > strong {
+  display: block;
+  margin-top: 20px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.sidebar > strong a {
+  display: block;
+  color: var(--accent) !important;
+  font-weight: 800 !important;
+  font-size: 1rem;
+  border-left: 3px solid var(--accent);
+  background: var(--surface-light);
+  padding: 10px 12px;
+}
+
+.sidebar > strong a:hover {
+  color: var(--accent-hover) !important;
 }
 
 /* Hauptinhalt */
@@ -520,14 +537,11 @@ body {
     padding: 35px 15px 20px;
   }
 
-  .home-header p {
-    font-size: 1rem;
-  }
-
   .project-selection {
     grid-template-columns: 1fr;
     width: calc(100% - 24px);
-    gap: 20px;
+    max-width: 500px;
+    gap: 18px;
     margin: 20px auto 35px;
   }
 
@@ -540,7 +554,7 @@ body {
   }
 
   .project-tile-caption {
-    padding: 17px;
+    padding: 15px;
   }
 
   .project-tile-caption h2 {
@@ -584,6 +598,11 @@ body {
     display: block !important;
     width: 100% !important;
     padding: 8px 12px;
+  }
+
+  .sidebar > strong {
+    margin-top: 12px;
+    padding-top: 10px;
   }
 
   .content {
