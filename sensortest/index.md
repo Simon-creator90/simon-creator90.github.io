@@ -2,7 +2,7 @@
 ---
 ---
 
-<link rel="stylesheet" href="/style.css?v=5">
+<link rel="stylesheet" href="/style.css?v=6">
 
 <div class="site-layout">
 
@@ -10,11 +10,12 @@
 
 ### Sensortest
 
-- [Projektübersicht](#startseite)
 - [Sensorübersicht](#sensoren)
 - [Sensor testen](#testen)
 - [Funktionsweise](#ablauf)
-- [Zur Startseite]({{ '/' | relative_url }})
+- [Download](#downloads)
+
+**[↗ Startseite](/)**
 
 </aside>
 
@@ -29,7 +30,7 @@
 Mit der Sensortest-App kannst du überprüfen, welche Sensoren in deinem Smartphone vorhanden sind. Die App zeigt übersichtlich an, welche Sensoren verfügbar sind und welche nicht abgefragt werden können.
 
 <div class="product-image">
-  <img src="{{ '/ressourcen/sensortest.jpg' | relative_url }}" alt="Sensortest App mit Sensorübersicht">
+  <img src="/ressourcen/sensortest_liste.jpg" alt="Sensortest App mit Sensorübersicht">
 </div>
 
 ---
@@ -89,7 +90,7 @@ Durch Antippen eines verfügbaren Sensors gelangst du zu einer eigenen Testansic
 
 <div class="feature-row">
   <div class="feature-image">
-    <img src="{{ '/ressourcen/sensortest_beschleunigung.jpg' | relative_url }}" alt="Messwertanzeige des Beschleunigungssensors">
+    <img src="/ressourcen/sensortest_beschleunigung.jpg" alt="Messwertanzeige des Beschleunigungssensors">
   </div>
   <div class="feature-text">
     <h3>Beschleunigungssensor</h3>
@@ -109,6 +110,20 @@ Durch Antippen eines verfügbaren Sensors gelangst du zu einer eigenen Testansic
 3. Die farbliche Markierung zeigt den Verfügbarkeitsstatus.
 4. Ein verfügbarer Sensor kann durch Antippen ausgewählt werden.
 5. In der Testansicht werden die aktuellen Messwerte angezeigt.
+
+---
+
+<a id="downloads"></a>
+
+## Sensortest herunterladen
+
+<div class="download-area">
+
+<h3>Android-App</h3>
+
+<p><a href="/ressourcen/sensortest.apk" download>Sensortest herunterladen – sensortest.apk</a></p>
+
+</div>
 
 **Sensortest – die Sensoren deines Smartphones erkennen und ihre Messwerte direkt ausprobieren.**
 
