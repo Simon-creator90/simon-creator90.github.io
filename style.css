@@ -1,6 +1,6 @@
 
 /* ==================================================
-   ESP32 Connect – Responsive Dark Tech Theme
+   Gemeinsames Design – ESP32 Connect und Sensortest
    ================================================== */
 
 :root {
@@ -13,8 +13,6 @@
   --accent-hover: #42d9e8;
   --border: #304653;
 }
-
-/* Grundlayout */
 
 * {
   box-sizing: border-box;
@@ -39,7 +37,7 @@ body {
   overflow-x: hidden;
 }
 
-/* Äußere GitHub-Pages- und Jekyll-Container */
+/* Äußere GitHub-Pages-Container */
 
 .wrapper,
 .page-content,
@@ -55,7 +53,87 @@ body {
 }
 
 /* ==================================================
-   Desktop-Seitenaufbau
+   STARTSEITE – Projektauswahl
+   ================================================== */
+
+.home-page {
+  min-height: 100vh;
+}
+
+.home-header {
+  text-align: center;
+  padding: 55px 20px 30px;
+}
+
+.home-header h1 {
+  color: var(--accent);
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  line-height: 1.2;
+  margin: 0 0 12px;
+}
+
+.home-header p {
+  color: var(--muted);
+  font-size: 1.15rem;
+  margin: 0;
+}
+
+.project-selection {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 35px;
+  width: calc(100% - 60px);
+  max-width: 1300px;
+  margin: 35px auto 70px;
+}
+
+.project-tile {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  color: var(--text) !important;
+  text-decoration: none !important;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+.project-tile:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+}
+
+.project-tile img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  padding: 20px;
+  background: var(--surface-light);
+}
+
+.project-tile-caption {
+  padding: 24px;
+  text-align: center;
+}
+
+.project-tile-caption h2 {
+  color: var(--accent);
+  font-size: 1.8rem;
+  margin: 0 0 8px;
+}
+
+.project-tile-caption p {
+  color: var(--muted);
+  margin: 0;
+}
+
+/* ==================================================
+   PROJEKTSEITEN – Grundlayout
    ================================================== */
 
 .site-layout {
@@ -100,8 +178,8 @@ body {
 .sidebar a {
   display: block;
   padding: 9px 12px;
-  color: var(--muted);
-  text-decoration: none;
+  color: var(--muted) !important;
+  text-decoration: none !important;
   border-left: 3px solid transparent;
   border-radius: 5px;
   font-size: 0.95rem;
@@ -109,12 +187,12 @@ body {
 }
 
 .sidebar a:hover {
-  color: var(--accent);
+  color: var(--accent) !important;
   background: var(--surface-light);
 }
 
 .sidebar a.active {
-  color: var(--accent);
+  color: var(--accent) !important;
   background: var(--surface-light);
   border-left-color: var(--accent);
   font-weight: 700;
@@ -157,8 +235,6 @@ body {
   margin-top: 0;
 }
 
-/* Fließtext */
-
 .content p {
   color: var(--muted);
 }
@@ -167,7 +243,7 @@ body {
   color: var(--text);
 }
 
-/* Produktbild */
+/* Produktbilder */
 
 .product-image {
   text-align: center;
@@ -219,7 +295,6 @@ body {
   margin: 0 auto;
   border-radius: 9px;
   border: 1px solid var(--border);
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
 }
 
 .feature-card .feature-text {
@@ -236,7 +311,7 @@ body {
   margin-top: 0;
 }
 
-/* Diagramm-Bereich */
+/* Bild-Text-Zeile */
 
 .feature-row {
   display: grid;
@@ -265,7 +340,6 @@ body {
   margin: 0 auto;
   border-radius: 10px;
   border: 1px solid var(--border);
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
 }
 
 .feature-row .feature-text {
@@ -324,7 +398,7 @@ body {
   margin: 8px 12px 8px 0;
   padding: 12px 18px;
   background: var(--accent);
-  color: #101820;
+  color: #101820 !important;
   border-radius: 7px;
   font-weight: 700;
   text-decoration: none;
@@ -332,7 +406,59 @@ body {
 
 .download-area a:hover {
   background: var(--accent-hover);
+  color: #101820 !important;
+}
+
+/* ==================================================
+   SENSORTEST – Statusfarben
+   ================================================== */
+
+.sensor-status-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 25px 0 35px;
+}
+
+.sensor-status {
+  padding: 18px;
+  border-radius: 10px;
   color: #101820;
+  text-align: center;
+  min-width: 0;
+}
+
+.sensor-status strong {
+  display: block;
+  color: #101820;
+  margin: 6px 0;
+}
+
+.sensor-status p {
+  color: #17212a;
+  font-size: 0.9rem;
+  margin: 5px 0 0;
+}
+
+.sensor-status.available {
+  background: #54ed91;
+}
+
+.sensor-status.unavailable {
+  background: #f45e63;
+}
+
+.sensor-status.unqueryable {
+  background: #e8edf0;
+}
+
+.status-dot {
+  display: block;
+  width: 13px;
+  height: 13px;
+  margin: 0 auto 8px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.35);
 }
 
 /* ==================================================
@@ -354,10 +480,14 @@ body {
   .feature-grid {
     grid-template-columns: 1fr;
   }
+
+  .sensor-status-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* ==================================================
-   Smartphones und schmale Fenster
+   Smartphones
    ================================================== */
 
 @media (max-width: 750px) {
@@ -372,8 +502,6 @@ body {
     overflow-x: hidden;
   }
 
-  /* Alle äußeren Theme-Container */
-
   .wrapper,
   .page-content,
   .main-content,
@@ -386,7 +514,40 @@ body {
     padding: 0 !important;
   }
 
-  /* Seitenlayout nutzt den gesamten Bildschirm */
+  /* Startseite */
+
+  .home-header {
+    padding: 35px 15px 20px;
+  }
+
+  .home-header p {
+    font-size: 1rem;
+  }
+
+  .project-selection {
+    grid-template-columns: 1fr;
+    width: calc(100% - 24px);
+    gap: 20px;
+    margin: 20px auto 35px;
+  }
+
+  .project-tile {
+    border-radius: 13px;
+  }
+
+  .project-tile img {
+    padding: 12px;
+  }
+
+  .project-tile-caption {
+    padding: 17px;
+  }
+
+  .project-tile-caption h2 {
+    font-size: 1.5rem;
+  }
+
+  /* Projektseiten */
 
   .site-layout {
     display: block !important;
@@ -396,8 +557,6 @@ body {
     margin: 0 !important;
     padding: 5px !important;
   }
-
-  /* Navigation untereinander */
 
   .sidebar {
     position: static !important;
@@ -427,8 +586,6 @@ body {
     padding: 8px 12px;
   }
 
-  /* Hauptinhalt auf volle Breite */
-
   .content {
     display: block;
     width: 100% !important;
@@ -439,8 +596,6 @@ body {
     border-radius: 10px;
   }
 
-  /* Überschriften */
-
   .content h1 {
     font-size: 2rem;
   }
@@ -449,8 +604,6 @@ body {
     font-size: 1.4rem;
     margin-top: 35px;
   }
-
-  /* App-Karten untereinander */
 
   .feature-grid {
     display: grid;
@@ -475,13 +628,13 @@ body {
     max-height: 360px;
   }
 
-  /* Produktbild */
-
   .product-image img {
     max-width: 260px;
   }
 
-  /* Downloads */
+  .sensor-status-grid {
+    grid-template-columns: 1fr;
+  }
 
   .download-area {
     width: 100%;
@@ -523,9 +676,7 @@ body {
   }
 }
 
-/* ==================================================
-   Große Desktop-Bildschirme
-   ================================================== */
+/* Große Desktop-Bildschirme */
 
 @media (min-width: 1400px) {
 
