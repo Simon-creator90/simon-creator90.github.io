@@ -2,7 +2,7 @@
 ---
 ---
 
-<link rel="stylesheet" href="{{ '/style.css?v=4' | relative_url }}">
+<link rel="stylesheet" href="/style.css?v=5">
 
 <div class="site-layout">
 
