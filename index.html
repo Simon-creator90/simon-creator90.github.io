@@ -1,0 +1,44 @@
+
+---
+---
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projekte</title>
+  <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+</head>
+<body class="home-page">
+
+  <header class="home-header">
+    <h1>Meine Projekte</h1>
+    <p>Technik, Entwicklung und praktische Anwendungen</p>
+  </header>
+
+  <main class="project-selection">
+
+    <a class="project-tile" href="{{ '/esp32-connect/' | relative_url }}">
+      <img
+        src="{{ '/ressourcen/esp32_connect_app.png' | relative_url }}"
+        alt="ESP32 Connect App">
+      <div class="project-tile-caption">
+        <h2>ESP32 Connect</h2>
+        <p>Smartphone und ESP32 über Bluetooth verbinden</p>
+      </div>
+    </a>
+
+    <a class="project-tile" href="{{ '/sensortest/' | relative_url }}">
+      <img
+        src="{{ '/ressourcen/sensortest.jpg' | relative_url }}"
+        alt="Sensortest App">
+      <div class="project-tile-caption">
+        <h2>Sensortest</h2>
+        <p>Sensoren des Smartphones erkennen und testen</p>
+      </div>
+    </a>
+
+  </main>
+
+</body>
+</html>
